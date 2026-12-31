@@ -1032,6 +1032,60 @@ button {
   color: var(--ink-dark);
 }
 
+.bio-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.bio-portrait-frame {
+  background: var(--midnight);
+  border: 1px solid var(--line-gold-strong);
+  padding: 0.9rem;
+  cursor: pointer;
+  transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
+}
+
+.bio-portrait-frame:hover,
+.bio-portrait-frame:focus-visible {
+  transform: translateY(-3px);
+  border-color: var(--champagne-light);
+  box-shadow: 0 22px 42px -18px rgba(11, 25, 44, 0.55);
+  outline: none;
+}
+
+.bio-portrait-frame img {
+  width: 100%;
+  height: auto;
+  max-height: 440px;
+  object-fit: cover;
+  object-position: center top;
+  border: 1px solid rgba(212, 180, 117, 0.42);
+}
+
+.bio-portrait-cap {
+  padding: 0.8rem 0.35rem 0.2rem;
+  text-align: center;
+}
+
+.bio-portrait-cap strong {
+  display: block;
+  font-family: var(--font-masthead);
+  font-size: 0.78rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--champagne-light);
+  margin-bottom: 0.2rem;
+}
+
+.bio-portrait-cap span {
+  display: block;
+  font-family: var(--font-editorial);
+  font-style: italic;
+  font-size: 0.95rem;
+  color: var(--ink-light-muted);
+}
+
 .presence-panel {
   background: var(--midnight);
   color: var(--ink-light);
