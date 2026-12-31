@@ -177,4 +177,48 @@
       });
     });
   }
+
+  // Interactive Fullscreen Artwork Lightbox
+  const lightbox = document.getElementById("art-lightbox");
+  const lbImg = document.getElementById("lightbox-img");
+  const lbTitle = document.getElementById("lightbox-title");
+  const lbDesc = document.getElementById("lightbox-desc");
+  const lbClose = document.getElementById("lightbox-close");
+
+  function closeLightbox() {
+    if (!lightbox) return;
+    lightbox.classList.remove("is-open");
+    document.body.style.overflow = "";
+  }
+
+  document.querySelectorAll("[data-lightbox-src]").forEach((frame) => {
+    frame.setAttribute("tabindex", "0");
+    frame.setAttribute("role", "button");
+    const open = () => {
+      if (!lightbox || !lbImg) return;
+      lbImg.src = frame.dataset.lightboxSrc;
+      lbImg.alt = frame.dataset.lightboxTitle || "Artwork by Jovida Álvarez Díaz";
+      if (lbTitle) lbTitle.textContent = frame.dataset.lightboxTitle || "";
+      if (lbDesc) lbDesc.textContent = frame.dataset.lightboxCaption || "";
+      lightbox.classList.add("is-open");
+      document.body.style.overflow = "hidden";
+    };
+    frame.addEventListener("click", open);
+    frame.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        open();
+      }
+    });
+  });
+
+  if (lbClose) lbClose.addEventListener("click", closeLightbox);
+  if (lightbox) {
+    lightbox.addEventListener("click", (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+  }
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeLightbox();
+  });
 })();
