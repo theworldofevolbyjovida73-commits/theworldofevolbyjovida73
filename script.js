@@ -5,6 +5,7 @@
     en: {
       nav_phil: "Philosophy",
       nav_art: "Art Salon",
+      nav_pict: "Pictorialism",
       nav_books: "Publications",
       nav_eco: "2027 Vision",
       nav_about: "Biography",
@@ -27,6 +28,11 @@
       art_heading: "The 2027 Digital Art Salon",
       art_intro:
         "Original Art Deco and Neoclassical celestial illustrations by Jovida Álvarez Díaz—honored as Featured Artist #27 with The Art of Elysium. Click any artwork to inspect it full-screen.",
+      pict_eyebrow: "Portfolio Dedication · Nine-Year Retrospective (2018–2027)",
+      pict_title: "Modern Pictorialism & Art Deco: La Jolla to Pebble Beach",
+      pict_desc:
+        "Explore 43 curated plates across a nine-year timeline of California coastal serenity, elevated culinary salons, architectural poise, and Erté-inspired Art Deco couture—original photographs elevated into museum-grade fine art.",
+      pict_cta: "Enter the 9-Year Pictorialism Portfolio →",
       books_eyebrow: "Published Catalog · Amazon Kindle",
       books_heading: "Literary Publications",
       books_intro:
@@ -49,6 +55,7 @@
     es: {
       nav_phil: "Filosofía",
       nav_art: "Salón de Arte",
+      nav_pict: "Pictorialismo",
       nav_books: "Publicaciones",
       nav_eco: "Visión 2027",
       nav_about: "Biografía",
@@ -71,6 +78,11 @@
       art_heading: "El Salón de Arte Digital 2027",
       art_intro:
         "Ilustraciones celestiales Art Déco y neoclásicas de Jovida Álvarez Díaz—reconocida como Artista Destacada #27 en The Art of Elysium.",
+      pict_eyebrow: "Dedicatoria del Portafolio · Retrospectiva de 9 Años (2018–2027)",
+      pict_title: "Pictorialismo Moderno y Art Déco: De La Jolla a Pebble Beach",
+      pict_desc:
+        "Explora 43 obras curadas en una cronología de nueve años: serenidad costera de California, salones gastronómicos elevados, arquitectura y alta costura Art Déco.",
+      pict_cta: "Entrar al Portafolio de 9 Años →",
       books_eyebrow: "Catálogo Publicado · Amazon Kindle",
       books_heading: "Publicaciones Literarias",
       books_intro:
@@ -93,6 +105,7 @@
     it: {
       nav_phil: "Filosofia",
       nav_art: "Salone d'Arte",
+      nav_pict: "Pittorialismo",
       nav_books: "Pubblicazioni",
       nav_eco: "Visione 2027",
       nav_about: "Biografia",
@@ -115,6 +128,11 @@
       art_heading: "Il Salone d'Arte Digitale",
       art_intro:
         "Pittura digitale, geometria sacra, architettura classica e narrazione storica—riconosciuta come Featured Artist #27 presso The Art of Elysium.",
+      pict_eyebrow: "Dedica del Portfolio · Retrospettiva di 9 Anni (2018–2027)",
+      pict_title: "Pittorialismo Moderno e Art Déco: Da La Jolla a Pebble Beach",
+      pict_desc:
+        "Esplora 43 tavole curate lungo nove anni tra costa californiana, alta gastronomia, architettura classica e couture Art Déco.",
+      pict_cta: "Entra nel Portfolio di 9 Anni →",
       books_eyebrow: "Catalogo Pubblicato · Amazon Kindle",
       books_heading: "Pubblicazioni Letterarie",
       books_intro:

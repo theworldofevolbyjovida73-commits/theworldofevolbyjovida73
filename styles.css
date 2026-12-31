@@ -1213,3 +1213,58 @@ button {
     grid-template-columns: 1fr;
   }
 }
+
+/* Pictorialism & Art Deco 9-Year Portfolio Feature Banner */
+.pictorialism-banner {
+  margin-top: 3.5rem;
+  padding: clamp(1.75rem, 3.5vw, 2.75rem);
+  background: linear-gradient(135deg, rgba(19, 42, 70, 0.78), rgba(7, 17, 31, 0.92));
+  border: 1px solid var(--line-gold-strong);
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: clamp(1.5rem, 3.5vw, 3rem);
+  align-items: center;
+  box-shadow: var(--shadow-editorial);
+}
+
+.pictorialism-banner-copy h3 {
+  font-family: var(--font-editorial);
+  font-size: clamp(1.65rem, 2.6vw, 2.25rem);
+  font-weight: 500;
+  color: var(--ink-light);
+  margin: 0.75rem 0 0.85rem;
+  line-height: 1.2;
+}
+
+.pictorialism-banner-copy p {
+  color: var(--ink-light-muted);
+  margin: 0 0 1.5rem;
+  font-size: 0.96rem;
+}
+
+.pictorialism-trio {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+  align-items: stretch;
+}
+
+.pictorialism-trio img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border: 1px solid var(--line-gold);
+  transition: transform var(--transition), border-color var(--transition);
+}
+
+.pictorialism-trio:hover img {
+  border-color: var(--champagne-light);
+  transform: translateY(-3px);
+}
+
+@media (max-width: 960px) {
+  .pictorialism-banner {
+    grid-template-columns: 1fr;
+  }
+}
+
