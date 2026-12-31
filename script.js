@@ -9,8 +9,8 @@
       nav_eco: "2027 Vision",
       nav_about: "Biography",
       nav_contact: "Connect",
-      hero_eyebrow: "Jovida Álvarez Díaz · Founder & Creative Visionary",
-      hero_title: "The World of EVOL",
+      hero_eyebrow: "Jovida Álvarez Díaz, creator of “The World of EVOL by Jovida AD”",
+      hero_title: "The World of EVOL by Jovida AD",
       hero_sub: "Elegance · Virtue · Opus · Love",
       hero_lead:
         "An international cultural house uniting Neoclassical abstract digital art, bilingual Kindle literature, architectural thinking, and disciplined stewardship—grounded in the equilibrium of analytical logic and human emotion.",
@@ -23,10 +23,10 @@
       phil_heading: "The Architecture of EVOL",
       phil_intro:
         "Born from real loss and shaped by multidisciplinary study across Mexico, the United States, and Italy, EVOL bridges artistic beauty with operational rigor—teaching that the finest decisions emerge when logic and emotion govern in balance.",
-      art_eyebrow: "Visual Practice & Exhibition",
-      art_heading: "The Digital Art Salon",
+      art_eyebrow: "2027 Digital Art Collection · The Art of Elysium #27",
+      art_heading: "The 2027 Digital Art Salon",
       art_intro:
-        "Digital painting, conceptual imagery, sacred geometry, architectural motifs, and historical visual narratives—honored as Featured Artist #27 with The Art of Elysium.",
+        "Original Art Deco and Neoclassical celestial illustrations by Jovida Álvarez Díaz—honored as Featured Artist #27 with The Art of Elysium. Click any artwork to inspect it full-screen.",
       books_eyebrow: "Published Catalog · Amazon Kindle",
       books_heading: "Literary Publications",
       books_intro:
@@ -53,8 +53,8 @@
       nav_eco: "Visión 2027",
       nav_about: "Biografía",
       nav_contact: "Conectar",
-      hero_eyebrow: "Jovida Álvarez Díaz · Fundadora y Visionaria Creativa",
-      hero_title: "El Mundo de EVOL",
+      hero_eyebrow: "Jovida Álvarez Díaz, creadora de “The World of EVOL by Jovida AD”",
+      hero_title: "The World of EVOL by Jovida AD",
       hero_sub: "Elegancia · Virtud · Opus · Amor",
       hero_lead:
         "Una casa cultural internacional que une el arte digital abstracto neoclásico, la literatura bilingüe en Kindle, el pensamiento arquitectónico y la dirección ética—anclada en el equilibrio entre lógica analítica y emoción humana.",
@@ -67,10 +67,10 @@
       phil_heading: "La Arquitectura de EVOL",
       phil_intro:
         "Nacido de pérdidas reales y formado entre México, Estados Unidos e Italia, EVOL une la belleza artística con el rigor operativo: las mejores decisiones surgen cuando la lógica y la emoción gobiernan en equilibrio.",
-      art_eyebrow: "Obra Visual y Exhibición",
-      art_heading: "El Salón de Arte Digital",
+      art_eyebrow: "Colección de Arte Digital 2027 · The Art of Elysium #27",
+      art_heading: "El Salón de Arte Digital 2027",
       art_intro:
-        "Pintura digital, imagen conceptual, geometría sagrada, motivos arquitectónicos y narrativa histórica—reconocida como Artista Destacada #27 en The Art of Elysium.",
+        "Ilustraciones celestiales Art Déco y neoclásicas de Jovida Álvarez Díaz—reconocida como Artista Destacada #27 en The Art of Elysium.",
       books_eyebrow: "Catálogo Publicado · Amazon Kindle",
       books_heading: "Publicaciones Literarias",
       books_intro:
@@ -97,8 +97,8 @@
       nav_eco: "Visione 2027",
       nav_about: "Biografia",
       nav_contact: "Contatti",
-      hero_eyebrow: "Jovida Álvarez Díaz · Fondatrice e Visionaria Creativa",
-      hero_title: "Il Mondo di EVOL",
+      hero_eyebrow: "Jovida Álvarez Díaz, creatrice di “The World of EVOL by Jovida AD”",
+      hero_title: "The World of EVOL by Jovida AD",
       hero_sub: "Eleganza · Virtù · Opus · Amore",
       hero_lead:
         "Una casa culturale internazionale che unisce arte digitale neoclassica astratta, letteratura bilingue su Kindle, visione architettonica e responsabilità etica—fondata sull'equilibrio tra logica analitica ed emozione umana.",
