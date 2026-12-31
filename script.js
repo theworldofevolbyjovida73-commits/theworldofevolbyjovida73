@@ -31,7 +31,7 @@
       pict_eyebrow: "Portfolio Dedication · Nine-Year Retrospective (2018–2027)",
       pict_title: "Modern Pictorialism & Art Deco: La Jolla to Pebble Beach",
       pict_desc:
-        "Explore 46 curated plates across a nine-year timeline of California coastal serenity, elevated culinary salons, architectural poise, and Erté-inspired Art Deco couture—original photographs elevated into museum-grade fine art.",
+        "Explore 55 curated plates across a nine-year timeline of California coastal serenity, elevated culinary salons, architectural poise, and Erté-inspired Art Deco couture—original photographs elevated into museum-grade fine art.",
       pict_cta: "Enter the 9-Year Pictorialism Portfolio →",
       books_eyebrow: "Published Catalog · Amazon Kindle",
       books_heading: "Literary Publications",
@@ -81,7 +81,7 @@
       pict_eyebrow: "Dedicatoria del Portafolio · Retrospectiva de 9 Años (2018–2027)",
       pict_title: "Pictorialismo Moderno y Art Déco: De La Jolla a Pebble Beach",
       pict_desc:
-        "Explora 46 obras curadas en una cronología de nueve años: serenidad costera de California, salones gastronómicos elevados, arquitectura y alta costura Art Déco.",
+        "Explora 55 obras curadas en una cronología de nueve años: serenidad costera de California, salones gastronómicos elevados, arquitectura y alta costura Art Déco.",
       pict_cta: "Entrar al Portafolio de 9 Años →",
       books_eyebrow: "Catálogo Publicado · Amazon Kindle",
       books_heading: "Publicaciones Literarias",
@@ -131,7 +131,7 @@
       pict_eyebrow: "Dedica del Portfolio · Retrospettiva di 9 Anni (2018–2027)",
       pict_title: "Pittorialismo Moderno e Art Déco: Da La Jolla a Pebble Beach",
       pict_desc:
-        "Esplora 46 tavole curate lungo nove anni tra costa californiana, alta gastronomia, architettura classica e couture Art Déco.",
+        "Esplora 55 tavole curate lungo nove anni tra costa californiana, alta gastronomia, architettura classica e couture Art Déco.",
       pict_cta: "Entra nel Portfolio di 9 Anni →",
       books_eyebrow: "Catalogo Pubblicato · Amazon Kindle",
       books_heading: "Pubblicazioni Letterarie",
